@@ -21,7 +21,7 @@
 <summary><b>📡 Telecommunications Engineer in training</b></summary>
 <br/>
 
-4th-year Electronics and Telecommunications Engineering student at the **University of Dar es Salaam (UDSM)**.
+4th-year  Telecommunications Engineering student at the **University of Dar es Salaam (UDSM)**.
 </details>
 
 <details>
@@ -69,13 +69,13 @@ PataChako is an intelligent platform that helps people report, search, and recov
 <details open>
 <summary><b>🔍 Search for found items</b> (click to open or close)</summary>
 <br/>
-<img src="./assets/patachako-search.png" width="100%" alt="PataChako item search screen" />
+<img src="./patachako-search.png" width="100%" alt="PataChako item search screen" />
 </details>
 
 <details>
 <summary><b>📢 Report a lost item</b> (click to open)</summary>
 <br/>
-<img src="./assets/patachako-report.png" width="100%" alt="PataChako lost item report form" />
+<img src="./patachako-report.png" width="100%" alt="PataChako lost item report form" />
 </details>
 
 **Technology behind PataChako**
