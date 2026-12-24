@@ -1,7 +1,7 @@
 # Hey 👋 I'm Yudhassif
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Telecommunication+Engineering+Student;Software+Developer;AI+%26+Machine+Learning+(In+Progress);Bridging+Telecom+and+Software;Entrepreneur" alt="Dynamic Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Telecommunication+Engineering;Software+Developer;AI+%26+Machine+Learning+(In+Progress);Bridging+Telecom+and+Software;Entrepreneur" alt="Dynamic Introduction" />
 </p>
 
 <p align="center">
@@ -170,7 +170,7 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 **University of Dar es Salaam (UDSM)**
 
-BSc in Electronics and Telecommunications Engineering
+BSc in Telecommunications Engineering
 
 ## 📫 Connect With Me
 
