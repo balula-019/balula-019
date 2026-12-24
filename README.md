@@ -1,7 +1,7 @@
 # Hey 👋 I'm Yudhassif
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer;Backend+Engineer;Telecommunication+Engineering+Student;Java+%26+Spring+Boot+Developer;AI+%26+Machine+Learning+Enthusiast" alt="Dynamic Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Telecommunication+Engineering+Student;Software+Developer;AI+%26+Machine+Learning+(In+Progress);Bridging+Telecom+and+Software;Entrepreneur" alt="Dynamic Introduction" />
 </p>
 
 <p align="center">
@@ -9,24 +9,48 @@
 </p>
 
 <p align="center">
-  Building scalable software, designing reliable systems, and turning innovative ideas into real-world solutions.
+  <b>Telecommunications Engineering → Software Development → AI (in progress)</b><br/>
+  Bridging the gap between telecom and software as an entrepreneur.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 4th-year Electronics and Telecommunications Engineering student at **University of Dar es Salaam (UDSM)**.
-- 💻 Software Developer specializing in **Java and Spring Boot**.
-- 🏗️ Building REST APIs, Microservices, and Modular Monolith architectures using **Spring Modulith**.
-- 📨 Working with **RabbitMQ and Apache Kafka** for event-driven systems.
-- 🐳 Experienced in Docker, CI/CD, GitHub Actions, and deployment.
-- 🗄️ Working with PostgreSQL and Redis.
-- 📱 Developing mobile applications using Flutter and websites using React.
-- 🤖 Exploring practical AI and Machine Learning using Python, FastAPI, and Ollama.
-- 🚀 Founder and developer of **PataChako**, an AI-powered Lost & Found platform.
+<details open>
+<summary><b>📡 Telecommunications Engineer in training</b></summary>
+<br/>
 
-I enjoy solving real-world problems through technology, building reliable backend systems, and continuously developing my engineering skills.
+4th-year Electronics and Telecommunications Engineering student at the **University of Dar es Salaam (UDSM)**.
+</details>
+
+<details>
+<summary><b>💻 Software Developer</b></summary>
+<br/>
+
+Backend development with **Java and Spring Boot**: REST APIs, microservices and modular monoliths with Spring Modulith. Web apps with React and mobile apps with Flutter.
+</details>
+
+<details>
+<summary><b>🤖 AI and Machine Learning (in progress)</b></summary>
+<br/>
+
+Learning and building with Python, FastAPI and Ollama.
+</details>
+
+<details>
+<summary><b>🌉 Bridging telecom and software</b></summary>
+<br/>
+
+I combine my understanding of communication networks with software development to build services that connect people.
+</details>
+
+<details>
+<summary><b>🚀 Entrepreneur</b></summary>
+<br/>
+
+Founder and developer of **PataChako**, an AI-powered Lost and Found platform.
+</details>
 
 ## 🚀 Featured Project: PataChako
 
@@ -42,14 +66,17 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 **How PataChako works**
 
-<p align="center">
-  <img src="./assets/patachako-report.png" width="48%" alt="PataChako item reporting interface" />
-  <img src="./assets/patachako-search.png" width="48%" alt="PataChako item search interface" />
-</p>
+<details open>
+<summary><b>🔍 Search for found items</b> (click to open or close)</summary>
+<br/>
+<img src="./assets/patachako-search.png" width="100%" alt="PataChako item search screen" />
+</details>
 
-<p align="center">
-  <b>Report Lost or Found Items</b> &nbsp; | &nbsp; <b>Search for Lost Items</b>
-</p>
+<details>
+<summary><b>📢 Report a lost item</b> (click to open)</summary>
+<br/>
+<img src="./assets/patachako-report.png" width="100%" alt="PataChako lost item report form" />
+</details>
 
 **Technology behind PataChako**
 
@@ -60,26 +87,26 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 🌐 Website: [www.patachako.co.tz](https://www.patachako.co.tz)
 
-## 📊 GitHub Contributions & Statistics
+## 📊 GitHub Contributions & Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Contributions-540+-blue?style=for-the-badge&logo=github" alt="540 Contributions" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=balula-019&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=balula-019&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/Contributions-1000-blue?style=for-the-badge&logo=github" alt="1000 contributions" />
 </p>
 
 ### 💻 Most Used Programming Languages
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=balula-019&layout=donut&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Programming Languages" />
-</p>
+| Language | Share | |
+|---|---:|---|
+| Java | 60% | `████████████░░░░░░░░` |
+| React | 20% | `████░░░░░░░░░░░░░░░░` |
+| Python | 10% | `██░░░░░░░░░░░░░░░░░░` |
+| HTML, CSS and JavaScript | 10% | `██░░░░░░░░░░░░░░░░░░` |
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=balula-019&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity" />
-</p>
+<details>
+<summary><b>📈 View my contribution activity</b></summary>
+<br/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=balula-019&theme=github-compact&hide_border=true" alt="GitHub contribution activity" />
+</details>
 
 ## 🛠️ Technologies & Tools
 
