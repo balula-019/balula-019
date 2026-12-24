@@ -1,4 +1,4 @@
-# Hey 👋 I'm Yudhassif
+# Hi, I'm Yudhassif
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Telecommunication+Engineering;Software+Developer;AI+%26+Machine+Learning+(In+Progress);Bridging+Telecom+and+Software;Entrepreneur" alt="Dynamic Introduction" />
@@ -18,44 +18,44 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 <details open>
-<summary><b>📡 Telecommunications Engineer in training</b></summary>
+<summary><b>Telecommunications Engineer in training</b></summary>
 <br/>
 
 4th-year Electronics and Telecommunications Engineering student at the **University of Dar es Salaam (UDSM)**.
 </details>
 
 <details>
-<summary><b>💻 Software Developer</b></summary>
+<summary><b>Software Developer</b></summary>
 <br/>
 
 Backend development with **Java and Spring Boot**: REST APIs, microservices and modular monoliths with Spring Modulith. Web apps with React and mobile apps with Flutter.
 </details>
 
 <details>
-<summary><b>🤖 AI and Machine Learning (in progress)</b></summary>
+<summary><b>AI and Machine Learning (in progress)</b></summary>
 <br/>
 
 Learning and building with Python, FastAPI and Ollama.
 </details>
 
 <details>
-<summary><b>🌉 Bridging telecom and software</b></summary>
+<summary><b>Bridging telecom and software</b></summary>
 <br/>
 
 I combine my understanding of communication networks with software development to build services that connect people.
 </details>
 
 <details>
-<summary><b>🚀 Entrepreneur</b></summary>
+<summary><b>Entrepreneur</b></summary>
 <br/>
 
 Founder and developer of **PataChako**, an AI-powered Lost and Found platform.
 </details>
 
-## 🚀 Featured Project: PataChako
+## Featured Project: PataChako
 
 ### AI-Powered Lost & Found Platform
 
@@ -70,13 +70,13 @@ PataChako is an intelligent platform that helps people report, search, and recov
 **How PataChako works**
 
 <details open>
-<summary><b>🔍 Search for found items</b> (click to open or close)</summary>
+<summary><b>Search for found items</b> (click to open or close)</summary>
 <br/>
 <img src="./patachako-search.png" width="100%" alt="PataChako item search screen" />
 </details>
 
 <details>
-<summary><b>📢 Report a lost item</b> (click to open)</summary>
+<summary><b>Report a lost item</b> (click to open)</summary>
 <br/>
 <img src="./patachako-report.png" width="100%" alt="PataChako lost item report form" />
 </details>
@@ -88,15 +88,15 @@ PataChako is an intelligent platform that helps people report, search, and recov
 - PostgreSQL: Database.
 - AI-powered matching: Helps identify potentially matching lost and found reports.
 
-🌐 Website: [www.patachako.co.tz](https://www.patachako.co.tz)
+Website: [www.patachako.co.tz](https://www.patachako.co.tz)
 
-## 📊 GitHub Contributions & Languages
+## GitHub Contributions & Languages
 
 <p align="center">
   <img src="https://img.shields.io/badge/Contributions-1000-blue?style=for-the-badge&logo=github" alt="1000 contributions" />
 </p>
 
-### 💻 Most Used Programming Languages
+### Most Used Programming Languages
 
 | Language | Share | |
 |---|---:|---|
@@ -106,20 +106,20 @@ PataChako is an intelligent platform that helps people report, search, and recov
 | HTML, CSS and JavaScript | 10% | `██░░░░░░░░░░░░░░░░░░` |
 
 <details>
-<summary><b>📈 View my contribution activity</b></summary>
+<summary><b>View my contribution activity</b></summary>
 <br/>
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=balula-019&theme=github-compact&hide_border=true" alt="GitHub contribution activity" />
 </details>
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,javascript,c" alt="Java, Python, JavaScript, C" />
 </p>
 
-### ⚙️ Backend Development & Architecture
+### Backend Development & Architecture
 
 <p>
   <img src="https://skillicons.dev/icons?i=spring,fastapi" alt="Spring, FastAPI" />
@@ -127,11 +127,11 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 `Java` · `Spring Boot` · `Spring Modulith` · `REST APIs` · `Microservices` · `Maven`
 
-### 📨 Messaging & Event-Driven Systems
+### Messaging & Event-Driven Systems
 
 `RabbitMQ` · `Apache Kafka`
 
-### 🌐 Frontend & Mobile Development
+### Frontend & Mobile Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,flutter,html,css" alt="React, Flutter, HTML, CSS" />
@@ -139,7 +139,7 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 `React` · `Flutter` · `HTML5` · `CSS3`
 
-### 🗄️ Databases
+### Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,redis" alt="PostgreSQL, Redis" />
@@ -147,7 +147,7 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 `PostgreSQL` · `Redis`
 
-### 🐳 DevOps & Infrastructure
+### DevOps & Infrastructure
 
 <p>
   <img src="https://skillicons.dev/icons?i=docker,githubactions,git" alt="Docker, GitHub Actions, Git" />
@@ -155,7 +155,7 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 `Docker` · `CI/CD` · `GitHub Actions` · `Containerization` · `Deployment`
 
-### 🤖 Artificial Intelligence & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi" alt="Python, FastAPI" />
@@ -163,19 +163,19 @@ PataChako is an intelligent platform that helps people report, search, and recov
 
 `Python` · `FastAPI` · `Ollama` · `AI Model Development` · `Machine Learning`
 
-### 🔧 Development Tools
+### Development Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=idea,vscode,postman,figma" alt="IntelliJ IDEA, VS Code, Postman, Figma" />
 </p>
 
-## 🎓 Education
+## Education
 
 **University of Dar es Salaam (UDSM)**
 
 BSc in Telecommunications Engineering
 
-## 📫 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://github.com/balula-019">
@@ -196,5 +196,5 @@ BSc in Telecommunications Engineering
 </p>
 
 <p align="center">
-  <b>Building. Learning. Innovating. 🚀</b>
+  <b>Building. Learning. Innovating.</b>
 </p>
